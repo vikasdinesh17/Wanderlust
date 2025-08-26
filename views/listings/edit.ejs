@@ -1,0 +1,43 @@
+<% layout('/layouts/boiler') -%>
+<body>
+    <div class="row">
+        <div class="col-8 offset-2">
+            <h3>Edit listing here</h3>
+    <form action="/listing/<%= Listings._id %>?_method=PUT" method="post">
+        <div class="mb-3">
+            <label for="title" class="form-label">Title</label>
+            <input type="text" name="Listing[title]" value="<%= Listings.title %>" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label for="description" class="form-label">Description</label>
+            <textarea type="text" name="Listing[description]" class="form-control"><%= Listings.description %></textarea>
+            
+        </div>
+
+        <div class="mb-3">
+                <label for="image" class="form-label">Title</label>
+                <input type="text" name="Listing[image]" value="<%= Listings.image %>" class="form-control">
+                
+        </div>
+
+        <div class="mb-3">
+            <label for="price" class="form-label">Price</label>
+            <input type="number" name="Listing[price]" value="<%= Listings.price %>" class="form-control">
+        </div>
+
+            <div class="mb-3">
+                <label for="location" class="form-label">Location</label>
+                <input type="text" name="Listing[location]"value="<%= Listings.location %>" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                    <label for="country" class="form-label">Country</label>
+                    <input type="text" name="Listing[country]"value="<%= Listings.country %>" class="form-control">
+            </div>
+            <br>
+        <button type="submit" class="btn btn-outline-primary">Edit</button>
+    </form>
+    </div>
+    </div>
+</body>
+</html>

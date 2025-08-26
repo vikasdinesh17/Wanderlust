@@ -1,0 +1,63 @@
+<% layout('/layouts/boiler') -%>
+<body>
+    <div class="row">
+        <div class="col-8 offset-2">
+            <h3>Create New Listing</h3>
+            <form action="/listing" method="post"  novalidate class="needs-validation">
+                <div class="mb-3">
+                    <label for="title" class="form-label">Title</label>
+                    <input type="text" name="Listing[title]" 
+                    placeholder="Enter the title here" class="form-control" required>
+                    <div class="valid-feedback">
+                        Title looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                        Please choose the title
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="description" class="form-label">Description</label>
+                    <textarea type="text" name="Listing[description]" 
+                    placeholder="Enter the description here" class="form-control" required></textarea>
+                    <div class="valid-feedback">
+                        Description looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                        Please add short description
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="image" class="form-label">Image Url</label>
+                    <input type="text" name="Listing[image]" placeholder="Enter the URL/Link here" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label for="price" class="form-label">Price</label>
+                    <input  name="Listing[price]" 
+                    placeholder="Enter the Price here" class="form-control" required>
+                    <div class="invalid-feedback">
+                        Price should be valid
+                    </div>
+                </div>
+                <div class="mb-3" >
+                    <label for="location" class="form-label">Location</label>
+                    <input type="text" name="Listing[location]"
+                    placeholder="Enter the location here" class="form-control" required>
+                    <div class="invalid-feedback">
+                        Location should be valid
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="country" class="form-label">Country</label>
+                    <input type="text" name="Listing[country]" 
+                    placeholder="Enter the country here" class="form-control" required>
+                    <div class="invalid-feedback">
+                        Country should be valid
+                    </div>
+                </div>
+                <br>
+                <button type="submit" class="btn btn-outline-primary">Add</button>
+            </form>
+        </div>
+    </div>  
+</body>
+</html>
